@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" opacity="0.06">
+  <!-- Circuit board background pattern -->
+  <!-- Horizontal traces -->
+  <line x1="0" y1="100" x2="200" y2="100" stroke="#00f0ff" stroke-width="1"/>
+  <line x1="220" y1="100" x2="400" y2="100" stroke="#00f0ff" stroke-width="1"/>
+  <line x1="0" y1="200" x2="350" y2="200" stroke="#7b61ff" stroke-width="1"/>
+  <line x1="450" y1="200" x2="800" y2="200" stroke="#7b61ff" stroke-width="1"/>
+  <line x1="100" y1="300" x2="700" y2="300" stroke="#00f0ff" stroke-width="1"/>
+  <line x1="0" y1="400" x2="250" y2="400" stroke="#ffd166" stroke-width="0.8"/>
+  <line x1="300" y1="400" x2="800" y2="400" stroke="#ffd166" stroke-width="0.8"/>
+  <line x1="50" y1="500" x2="600" y2="500" stroke="#00f0ff" stroke-width="1"/>
+  <!-- Vertical traces -->
+  <line x1="100" y1="0" x2="100" y2="280" stroke="#00f0ff" stroke-width="1"/>
+  <line x1="100" y1="320" x2="100" y2="600" stroke="#00f0ff" stroke-width="1"/>
+  <line x1="200" y1="80" x2="200" y2="600" stroke="#7b61ff" stroke-width="1"/>
+  <line x1="350" y1="0" x2="350" y2="180" stroke="#00f0ff" stroke-width="1"/>
+  <line x1="350" y1="220" x2="350" y2="600" stroke="#00f0ff" stroke-width="1"/>
+  <line x1="500" y1="0" x2="500" y2="380" stroke="#7b61ff" stroke-width="1"/>
+  <line x1="500" y1="420" x2="500" y2="600" stroke="#7b61ff" stroke-width="1"/>
+  <line x1="650" y1="0" x2="650" y2="600" stroke="#00f0ff" stroke-width="0.8"/>
+  <!-- Via holes / nodes -->
+  <circle cx="100" cy="100" r="4" fill="none" stroke="#00f0ff" stroke-width="1.5"/>
+  <circle cx="100" cy="300" r="4" fill="none" stroke="#00f0ff" stroke-width="1.5"/>
+  <circle cx="200" cy="200" r="4" fill="none" stroke="#7b61ff" stroke-width="1.5"/>
+  <circle cx="350" cy="300" r="4" fill="none" stroke="#00f0ff" stroke-width="1.5"/>
+  <circle cx="500" cy="200" r="4" fill="none" stroke="#7b61ff" stroke-width="1.5"/>
+  <circle cx="350" cy="400" r="4" fill="none" stroke="#ffd166" stroke-width="1.5"/>
+  <circle cx="650" cy="300" r="4" fill="none" stroke="#00f0ff" stroke-width="1.5"/>
+  <circle cx="500" cy="400" r="4" fill="none" stroke="#7b61ff" stroke-width="1.5"/>
+  <!-- Component pads -->
+  <rect x="160" y="90" width="20" height="20" fill="none" stroke="#00f0ff" stroke-width="1" rx="1"/>
+  <rect x="440" y="190" width="20" height="20" fill="none" stroke="#7b61ff" stroke-width="1" rx="1"/>
+  <rect x="310" y="390" width="20" height="20" fill="none" stroke="#ffd166" stroke-width="1" rx="1"/>
+  <rect x="610" y="290" width="20" height="20" fill="none" stroke="#00f0ff" stroke-width="1" rx="1"/>
+</svg>

@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Janvi Parmar — VLSI & AI Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Exo+2:wght@300;400;500;600&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-outer" id="cursorOuter"></div>
+  <div class="cursor-inner" id="cursorInner"></div>
+
+  <!-- Intro Overlay -->
+  <div class="intro-overlay" id="introOverlay">
+    <canvas id="introCanvas"></canvas>
+    <div class="intro-text-wrap">
+      <div class="intro-chip-label">INITIALIZING SYSTEM...</div>
+      <div class="intro-name" id="introName">JANVI PARMAR</div>
+      <div class="intro-bar"><div class="intro-bar-fill" id="introBarFill"></div></div>
+      <div class="intro-status" id="introStatus">Loading semiconductor matrix...</div>
+    </div>
+  </div>
+
+  <!-- Background Canvas -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- ── NAV ── -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <svg width="28" height="28" viewBox="0 0 28 28"><rect x="6" y="6" width="16" height="16" fill="none" stroke="#00f0ff" stroke-width="1.5"/><rect x="10" y="10" width="8" height="8" fill="#00f0ff" opacity="0.3"/><line x1="2" y1="14" x2="6" y2="14" stroke="#00f0ff" stroke-width="1.5"/><line x1="22" y1="14" x2="26" y2="14" stroke="#00f0ff" stroke-width="1.5"/><line x1="14" y1="2" x2="14" y2="6" stroke="#00f0ff" stroke-width="1.5"/><line x1="14" y1="22" x2="14" y2="26" stroke="#00f0ff" stroke-width="1.5"/></svg>
+      <span>JP</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#hackathons" class="nav-link">Hackathons</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero-chip-wrap">
+      <canvas id="chipCanvas"></canvas>
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag">[ SYSTEM ONLINE — NODE 0x1A ]</div>
+      <h1 class="hero-name">JANVI<br/><span class="accent">PARMAR</span></h1>
+      <div class="hero-title">
+        <span class="typing-text" id="typingText"></span><span class="cursor-blink">|</span>
+      </div>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">
+          <span class="btn-icon">◈</span> View Projects
+        </a>
+        <a href="assets/resume.pdf" class="btn btn-ghost" download>
+          <span class="btn-icon">↓</span> Download Resume
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <span class="btn-icon">⊕</span> Contact Me
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-val" data-val="1">0</span><span class="stat-label">Hackathons</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-val" data-val="6">0</span><span class="stat-label">Projects</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-val" data-val="10">0</span><span class="stat-label">Skills</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="section about-section" id="about">
+    <div class="section-header">
+      <div class="section-tag">// MODULE_02 — ABOUT</div>
+      <h2 class="section-title">System <span class="accent">Profile</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-left">
+        <div class="wafer-container">
+          <svg class="wafer-svg" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+            <!-- Silicon wafer -->
+            <circle cx="120" cy="120" r="110" fill="none" stroke="#00f0ff" stroke-width="1" opacity="0.3"/>
+            <circle cx="120" cy="120" r="100" fill="rgba(0,240,255,0.03)" stroke="#00f0ff" stroke-width="0.5" opacity="0.4"/>
+            <circle cx="120" cy="120" r="80" fill="none" stroke="#7b61ff" stroke-width="0.5" stroke-dasharray="4 3" opacity="0.5"/>
+            <!-- Chip grid -->
+            <g stroke="#00f0ff" stroke-width="0.4" opacity="0.25">
+              <line x1="60" y1="40" x2="60" y2="200"/><line x1="80" y1="30" x2="80" y2="210"/>
+              <line x1="100" y1="25" x2="100" y2="215"/><line x1="120" y1="22" x2="120" y2="218"/>
+              <line x1="140" y1="25" x2="140" y2="215"/><line x1="160" y1="30" x2="160" y2="210"/>
+              <line x1="180" y1="40" x2="180" y2="200"/><line x1="40" y1="60" x2="200" y2="60"/>
+              <line x1="30" y1="80" x2="210" y2="80"/><line x1="25" y1="100" x2="215" y2="100"/>
+              <line x1="22" y1="120" x2="218" y2="120"/><line x1="25" y1="140" x2="215" y2="140"/>
+              <line x1="30" y1="160" x2="210" y2="160"/><line x1="40" y1="180" x2="200" y2="180"/>
+            </g>
+            <!-- Die cells -->
+            <g class="wafer-dies">
+              <rect x="78" y="58" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+              <rect x="98" y="58" width="20" height="20" fill="rgba(123,97,255,0.1)" stroke="#7b61ff" stroke-width="0.5"/>
+              <rect x="118" y="58" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+              <rect x="138" y="58" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+              <rect x="58" y="78" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+              <rect x="78" y="78" width="20" height="20" fill="rgba(255,209,102,0.12)" stroke="#ffd166" stroke-width="0.5"/>
+              <rect x="98" y="78" width="20" height="20" fill="rgba(0,240,255,0.15)" stroke="#00f0ff" stroke-width="1"/>
+              <rect x="118" y="78" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+              <rect x="138" y="78" width="20" height="20" fill="rgba(123,97,255,0.1)" stroke="#7b61ff" stroke-width="0.5"/>
+              <rect x="158" y="78" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+              <rect x="58" y="98" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+              <rect x="78" y="98" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+              <rect x="98" y="98" width="40" height="40" fill="rgba(0,240,255,0.12)" stroke="#00f0ff" stroke-width="1.2"/>
+              <rect x="138" y="98" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+              <rect x="158" y="98" width="20" height="20" fill="rgba(255,209,102,0.12)" stroke="#ffd166" stroke-width="0.5"/>
+              <rect x="58" y="118" width="20" height="20" fill="rgba(123,97,255,0.1)" stroke="#7b61ff" stroke-width="0.5"/>
+              <rect x="78" y="118" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+              <rect x="138" y="118" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+              <rect x="158" y="118" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+              <rect x="58" y="138" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+              <rect x="78" y="138" width="20" height="20" fill="rgba(255,209,102,0.12)" stroke="#ffd166" stroke-width="0.5"/>
+              <rect x="98" y="138" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+              <rect x="118" y="138" width="20" height="20" fill="rgba(123,97,255,0.1)" stroke="#7b61ff" stroke-width="0.5"/>
+              <rect x="138" y="138" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+              <rect x="158" y="138" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+              <rect x="78" y="158" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+              <rect x="98" y="158" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+              <rect x="118" y="158" width="20" height="20" fill="rgba(123,97,255,0.1)" stroke="#7b61ff" stroke-width="0.5"/>
+              <rect x="138" y="158" width="20" height="20" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="0.5"/>
+            </g>
+            <!-- Center label -->
+            <text x="120" y="122" text-anchor="middle" fill="#00f0ff" font-family="'Share Tech Mono'" font-size="7" opacity="0.8">KV-CHIP</text>
+            <text x="120" y="132" text-anchor="middle" fill="#7b61ff" font-family="'Share Tech Mono'" font-size="5" opacity="0.6">28nm FinFET</text>
+            <!-- Notch -->
+            <path d="M110 230 A110 110 0 0 0 130 230" fill="#0a0a0f" stroke="#00f0ff" stroke-width="1" opacity="0.5"/>
+          </svg>
+          <div class="wafer-glow"></div>
+        </div>
+      </div>
+      <div class="about-right">
+        <p class="about-bio">
+I'm a <span class="highlight">Computer Engineering student</span> passionate about building intelligent systems and embedded technologies. I enjoy working on electronics projects, IoT systems, and AI-based solutions that combine hardware and software innovation.
+</p>
+        <div class="timeline">
+          <div class="timeline-item" data-delay="0">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">2022–2025</div>
+<div class="timeline-title">Diploma in Information and Communication Technology</div>
+<div class="timeline-sub">A.V. Parekh Technical Institute, Rajkot</div>
+            </div>
+          </div>
+          <div class="timeline-item" data-delay="1">
+            <div class="timeline-dot gold"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">Achievement</div>
+              <div class="timeline-title">Electronics & IoT Project Developerr</div>
+              <div class="timeline-sub">Passionate about transforming ideas into working technology solutions.</div>
+            </div>
+          </div>
+          <div class="timeline-item" data-delay="2">
+            <div class="timeline-dot purple"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">Focus Areas</div>
+              <div class="timeline-title">AI • Embedded Systems • VLSI • Semiconductor Technologies</div>
+              <div class="timeline-sub">Hardware-software co-design enthusiast</div>
+            </div>
+          </div>
+          <div class="timeline-item" data-delay="3">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">Passion</div>
+              <div class="timeline-title">Hackathons, Innovation & Hardware Prototyping</div>
+              <div class="timeline-sub">Passionate about building solutions that connect electronics, software intelligence, and real-world applications.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section class="section skills-section" id="skills">
+    <div class="section-header">
+      <div class="section-tag">// MODULE_03 — SKILLS</div>
+      <h2 class="section-title">Chip <span class="accent">Modules</span></h2>
+    </div>
+    <div class="skills-board">
+      <div class="skills-cluster">
+        <div class="cluster-label">PROGRAMMING CORE</div>
+        <div class="skill-chips">
+          <div class="skill-chip" data-level="90">
+            <div class="chip-body">
+              <svg class="chip-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span>Python</span>
+            </div>
+            <div class="chip-level"><div class="chip-level-fill"></div></div>
+          </div>
+          <div class="skill-chip" data-level="80">
+            <div class="chip-body">
+              <svg class="chip-icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span>Java</span>
+            </div>
+            <div class="chip-level"><div class="chip-level-fill"></div></div>
+          </div>
+          <div class="skill-chip" data-level="85">
+            <div class="chip-body">
+              <svg class="chip-icon" viewBox="0 0 24 24"><path d="M4 4l16 0M4 12l16 0M4 20l16 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <span>HTML</span>
+            </div>
+            <div class="chip-level"><div class="chip-level-fill"></div></div>
+          </div>
+          <div class="skill-chip" data-level="80">
+            <div class="chip-body">
+              <svg class="chip-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="1"/></svg>
+              <span>CSS</span>
+            </div>
+            <div class="chip-level"><div class="chip-level-fill"></div></div>
+          </div>
+          <div class="skill-chip" data-level="75">
+            <div class="chip-body">
+              <svg class="chip-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H7l5-8v4h4l-5 8z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span>JavaScript</span>
+            </div>
+            <div class="chip-level"><div class="chip-level-fill"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="skills-cluster">
+        <div class="cluster-label">TECHNOLOGY STACK</div>
+        <div class="skill-chips">
+          <div class="skill-chip purple" data-level="78">
+            <div class="chip-body">
+              <svg class="chip-icon" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span>Machine Learning</span>
+            </div>
+            <div class="chip-level"><div class="chip-level-fill"></div></div>
+          </div>
+          <div class="skill-chip purple" data-level="82">
+            <div class="chip-body">
+              <svg class="chip-icon" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span>Data Analysis</span>
+            </div>
+            <div class="chip-level"><div class="chip-level-fill"></div></div>
+          </div>
+          <div class="skill-chip gold" data-level="70">
+            <div class="chip-body">
+              <svg class="chip-icon" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" stroke="currentColor" stroke-width="1.5"/><line x1="12" y1="12" x2="12" y2="16" stroke="currentColor" stroke-width="1.5"/><line x1="10" y1="14" x2="14" y2="14" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span>VLSI Concepts</span>
+            </div>
+            <div class="chip-level"><div class="chip-level-fill"></div></div>
+          </div>
+          <div class="skill-chip gold" data-level="68">
+            <div class="chip-body">
+              <svg class="chip-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span>Semiconductor Basics</span>
+            </div>
+            <div class="chip-level"><div class="chip-level-fill"></div></div>
+          </div>
+          <div class="skill-chip" data-level="75">
+            <div class="chip-body">
+              <svg class="chip-icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8.5" cy="8.5" r="1.5" fill="currentColor"/><polyline points="21 15 16 10 5 21" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span>UI/UX Design</span>
+            </div>
+            <div class="chip-level"><div class="chip-level-fill"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- PCB trace connector -->
+    <svg class="skills-trace" viewBox="0 0 800 60" preserveAspectRatio="none">
+      <path class="trace-path" d="M0,30 L100,30 L130,10 L670,10 L700,30 L800,30" fill="none" stroke="#00f0ff" stroke-width="1" stroke-dasharray="800" stroke-dashoffset="800"/>
+    </svg>
+  </section>
+
+  <!-- ── HACKATHONS ── -->
+  <section class="section hackathons-section" id="hackathons">
+    <div class="section-header">
+      <div class="section-tag">// MODULE_04 — HACKATHONS</div>
+      <h2 class="section-title">Battle <span class="accent">Records</span></h2>
+    </div>
+    <div class="hack-grid">
+      <div class="hack-card" data-index="0">
+        <div class="hack-card-corner tl"></div>
+        <div class="hack-card-corner tr"></div>
+        <div class="hack-card-corner bl"></div>
+        <div class="hack-card-corner br"></div>
+        <div class="hack-index">01</div>
+        <div class="hack-badge purple">GOVT.</div>
+        <h3 class="hack-title">UIDAI Hackathon</h3>
+        <p class="hack-desc">Developed a Predictive Demand Analytics system to optimize Aadhaar service center operations.
+The solution analyzes historical enrolment and update data to predict service demand, detect seasonal spikes, and enable proactive resource allocation, helping reduce overcrowding and waiting time at Aadhaar centers.</p>
+        <div class="hack-tech">
+          <span>Python</span><span>OpenCV</span><span>Deep Learning</span>
+        </div>
+        <div class="hack-role">Role: <span class="accent">AI Developer</span></div>
+        <div class="hack-signal"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section class="section projects-section" id="projects">
+    <div class="section-header">
+      <div class="section-tag">// MODULE_05 — PROJECTS</div>
+      <h2 class="section-title"><span class="accent">Designs</span></h2>
+    </div>
+    <div class="projects-grid">
+      <!-- Connector SVG -->
+      <svg class="proj-connectors" id="projConnectors" viewBox="0 0 900 500" preserveAspectRatio="none">
+        <path class="conn-line" d="M300,120 L600,120" stroke="#7b61ff" stroke-width="0.8" stroke-dasharray="5 3" opacity="0.4"/>
+        <path class="conn-line" d="M150,280 L450,180" stroke="#00f0ff" stroke-width="0.8" stroke-dasharray="5 3" opacity="0.3"/>
+        <path class="conn-line" d="M600,260 L750,200" stroke="#ffd166" stroke-width="0.8" stroke-dasharray="5 3" opacity="0.3"/>
+        <circle class="conn-node" cx="300" cy="120" r="3" fill="#7b61ff"/>
+        <circle class="conn-node" cx="600" cy="120" r="3" fill="#7b61ff"/>
+        <circle class="conn-node" cx="150" cy="280" r="3" fill="#00f0ff"/>
+        <circle class="conn-node" cx="750" cy="200" r="3" fill="#ffd166"/>
+      </svg>
+      <div class="proj-card" data-project="0">
+        <div class="proj-chip-head">
+          <div class="proj-chip-pins left">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="proj-chip-label">EMB_SYS_01</div>
+          <div class="proj-chip-pins right">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="proj-content">
+          <h3 class="proj-title">Wireless Timetable Display System</h3>
+          <p class="proj-desc">WiFi-enabled LED display system that automatically shows class timetables using a P10 LED matrix. The system includes a web interface for updating schedules and an RTC module for accurate time-based display control.</p>
+          <div class="proj-stack">
+            <span>Arduino</span><span>ESP8266</span><span>P10 Display</span><span>IoT</span><span>Web Interface</span>
+          </div>
+        </div>
+        <div class="proj-glow"></div>
+      </div>
+      <div class="proj-card" data-project="1">
+        <div class="proj-chip-head">
+          <div class="proj-chip-pins left">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="proj-chip-label">IOT_SYS_02</div>
+          <div class="proj-chip-pins right">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="proj-content">
+          <h3 class="proj-title">RFID Smart Attendance System</h3>
+          <p class="proj-desc">Smart attendance system using dual RFID readers to track student entry and exit. The system records attendance in a database, displays student information on an LCD, and controls door access through an electronic lock</p>
+          <div class="proj-stack">
+            <span>ESP8266</span><span>RFID</span><span>MySQL</span><span>IoT</span><span>Embedded Systems</span>
+          </div>
+        </div>
+        <div class="proj-glow"></div>
+      </div>
+      <div class="proj-card" data-project="2">
+        <div class="proj-chip-head">
+          <div class="proj-chip-pins left">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="proj-chip-label">ROBOTICS_03</div>
+          <div class="proj-chip-pins right">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="proj-content">
+          <h3 class="proj-title">Bluetooth Controlled Smart Vehicle</h3>
+          <p class="proj-desc">Bluetooth-based robotic vehicle controlled through a mobile application. The system allows real-time movement including forward, backward, left, and right using motor drivers and Arduino.</p>
+          <div class="proj-stack">
+            <span>Python</span><span>OpenCV</span><span>IoT</span><span>REST API</span>
+          </div>
+        </div>
+        <div class="proj-glow"></div>
+      </div>
+      <div class="proj-card" data-project="3">
+        <div class="proj-chip-head">
+          <div class="proj-chip-pins left">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="proj-chip-label">SAFETY_SYS_04</div>
+          <div class="proj-chip-pins right">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="proj-content">
+          <h3 class="proj-title">Landmine Detection Prototype</h3>
+          <p class="proj-desc">Remote-controlled robotic vehicle prototype designed to simulate safe landmine detection using sensors and wireless control. Demonstrates the use of robotics in hazardous and defense-related environments.</p>
+          <div class="proj-stack">
+            <span>Arduino</span><span>Sensors</span><span>Robotics</span><span>Embedded Systems</span>
+          </div>
+        </div>
+        <div class="proj-glow"></div>
+      </div>
+      <div class="proj-card" data-project="4">
+        <div class="proj-chip-head">
+          <div class="proj-chip-pins left">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="proj-chip-label">HW_DESIGN_05</div>
+          <div class="proj-chip-pins right">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="proj-content">
+          <h3 class="proj-title">Custom Embedded Development Board</h3>
+          <p class="proj-desc">Custom-designed embedded development board integrating ATmega32A microcontroller, ESP32-S3 WiFi module, MPU6050 motion sensor, and communication interfaces like UART, I2C, and SPI for IoT and embedded applications.</p>
+          <div class="proj-stack">
+            <span>KiCad</span><span>ATmega32A</span><span>ESP32-S3</span><span>PCB Design</span><span>Embedded Systems</span>
+          </div>
+        </div>
+        <div class="proj-glow"></div>
+      </div>
+      <div class="proj-card" data-project="5">
+        <div class="proj-chip-head">
+          <div class="proj-chip-pins left">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="proj-chip-label">WEB_SYS_06</div>
+          <div class="proj-chip-pins right">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="proj-content">
+          <h3 class="proj-title">Attendance Management System</h3>
+          <p class="proj-desc">Developed a web-based attendance management system that allows administrators to manage student records, track attendance, and generate reports through an interactive dashboard.
+
+The system simplifies attendance monitoring by providing secure login, real-time record updates, and structured database management for educational institutions.</p>
+          <div class="proj-stack">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span>
+          </div>
+        </div>
+        <div class="proj-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="section contact-section" id="contact">
+    <div class="section-header">
+      <div class="section-tag">// MODULE_06 — CONTACT</div>
+      <h2 class="section-title">Control <span class="accent">Panel</span></h2>
+    </div>
+    <div class="contact-panel">
+      <div class="panel-header">
+        <div class="panel-light green"></div>
+        <div class="panel-light yellow"></div>
+        <div class="panel-light red"></div>
+        <span class="panel-label">SEMICONDUCTOR COMMS — NODE ACTIVE</span>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-node" id="contactEmail">
+          <div class="node-signal-line"></div>
+          <div class="node-icon">
+            <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m2 7 10 7 10-7" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+          </div>
+          <div class="node-info">
+            <div class="node-label">EMAIL</div>
+            <a href="mailto:krishvajar@gmail.com" class="node-value">janviiparmar9@gmail.com</a>
+          </div>
+          <div class="node-pulse"></div>
+        </div>
+        <div class="contact-node" id="contactLinkedIn">
+          <div class="node-signal-line"></div>
+          <div class="node-icon purple">
+            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7 10v7M7 7v.01M11 17v-4a2 2 0 0 1 4 0v4M11 10v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="node-info">
+            <div class="node-label">LINKEDIN</div>
+            <a href="https://linkedin.com/in/janvi-parmar-493030371r" target="_blank" class="node-value">linkedin.com/in/krishvajar</a>
+          </div>
+          <div class="node-pulse purple"></div>
+        </div>
+        <div class="contact-node" id="contactGitHub">
+          <div class="node-signal-line"></div>
+          <div class="node-icon gold">
+            <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="node-info">
+            <div class="node-label">GITHUB</div>
+            <a href="https://github.com/Janvi-3110" target="_blank" class="node-value">github.com/krishvajar</a>
+          </div>
+          <div class="node-pulse gold"></div>
+        </div>
+      </div>
+      <!-- Signal SVG -->
+      <svg class="contact-signals" viewBox="0 0 800 100" preserveAspectRatio="none">
+        <path class="signal-path" d="M0,50 L100,50 L130,20 L160,80 L190,20 L220,80 L250,50 L800,50" fill="none" stroke="#00f0ff" stroke-width="1" opacity="0.3"/>
+        <path class="signal-path-2" d="M0,70 L200,70 L230,40 L260,100 L290,40 L320,70 L800,70" fill="none" stroke="#7b61ff" stroke-width="0.8" opacity="0.2"/>
+      </svg>
+      <div class="contact-cta">
+        <p>Ready to build the future of silicon intelligence?</p>
+        <a href="mailto:krishvajar@gmail.com" class="btn btn-primary btn-large">
+          <span class="btn-icon">⊕</span> Initialize Connection
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-trace"></div>
+    <div class="footer-content">
+      <div class="footer-left">
+        <span class="footer-logo">KV_CHIP — 2025</span>
+        <span class="footer-sub">Computer Engineering · VLSI · AI</span>
+      </div>
+      <div class="footer-right">
+        <span class="footer-sig">Built at the junction of silicon &amp; intelligence</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+RESUME PLACEHOLDER
+==================
+Replace this file with your actual resume PDF.
+Rename your resume file to: resume.pdf
+Place it in the assets/ folder.
+
+The "Download Resume" button in the hero section 
+links to: assets/resume.pdf
