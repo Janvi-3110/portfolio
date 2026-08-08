@@ -96,11 +96,13 @@ in your browser.
 
 # 👨‍💻 Author
 
-Krish Vajar
+Janvi Parmar
 Computer Engineering Student
 
 GitHub
-https://github.com/vajar-krish
+https://github.com/Janvi-3110
+
+
 
 ---
 
